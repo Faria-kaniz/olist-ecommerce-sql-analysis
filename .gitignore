@@ -1,0 +1,13 @@
+# Generated database — rebuild locally with `python build_db.py`.
+# At ~127 MB it also exceeds GitHub's 100 MB per-file push limit.
+olist.db
+
+# Python
+__pycache__/
+*.pyc
+
+# Editor/OS cruft
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
